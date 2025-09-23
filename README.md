@@ -4,17 +4,17 @@
 
 ## 🛠️ Technologies & Tools
 
-**Languages:** Java, Python  
-**Backend:** FastAPI  
-**Frontend:** Streamlit 
-**Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn  
-**Tools:** Google Colab, Jupyter Notebook, Git, VS Code, PyCharm
+- **Languages:** Java, Python
+- **Backend:** FastAPI
+- **Frontend:** Streamlit
+- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
+- **Tools:** Google Colab, Jupyter Notebook, Git, VS Code, PyCharm
 
 ## 📫 Contact
 
-📧 **Email:** elmaz895@gmail.com  
-🔗 **LinkedIn:** [linkedin.com/in/anıl-elmaz-5628a3286](https://www.linkedin.com/in/anıl-elmaz-5628a3286/)  
-💻 **GitHub:** [github.com/AE1024](https://github.com/AE1024)
+- 📧 **Email:** elmaz895@gmail.com
+- 🔗 **LinkedIn:** [linkedin.com/in/anıl-elmaz-5628a3286](https://www.linkedin.com/in/anıl-elmaz-5628a3286/)
+- 💻 **GitHub:** [github.com/AE1024](https://github.com/AE1024)
 
 
 
