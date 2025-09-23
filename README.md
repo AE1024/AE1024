@@ -6,8 +6,9 @@
 
 **Languages:** Java, Python  
 **Backend:** FastAPI  
+**Frontend:** Streamlit
 **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn  
-**Tools:** Streamlit, Git, VS Code, PyCharm
+**Tools:** Google Colab, Jupyter Notebook, Git, VS Code, PyCharm
 
 ## 📫 Contact
 
